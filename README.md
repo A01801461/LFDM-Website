@@ -8,7 +8,7 @@ Bienvenido al repositorio oficial de **Los Frutos de María**, una marca dedicad
 
 ## 🌐 Sitio en Vivo
 La página web está publicada y puede visitarse en el siguiente enlace:
-👉 **[https://jpgarcia04.github.io/losFrutosDeMaria/index.html](https://jpgarcia04.github.io/losFrutosDeMaria/index.html)**
+👉 **[losfrutosdemaria.com](https://losfrutosdemaria.com)**
 
 ---
 
